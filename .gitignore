@@ -1,0 +1,4 @@
+# Install-specific files — ye repo me commit nahi hote
+config/config.json
+state.json
+*.tmp-*

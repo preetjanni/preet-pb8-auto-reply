@@ -1,0 +1,1 @@
+{"escalated":[{"at":"<ISO time>","kind":"dm","reason":"<kyun escalate kiya>","thread_fbid":"<thread_fbid>"}],"handled":{"comment":["<comment_id>"],"dm":{"<thread_fbid>":"<last_handled_message_id>"}}}
